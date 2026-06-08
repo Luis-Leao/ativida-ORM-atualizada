@@ -14,7 +14,7 @@ conforme o conteúdo da aula teórica.
 Inserção de Pikachu, Charizard e Bulbasaur no banco através do método
 `create()` do Repository (ORMLite executa o INSERT automaticamente).
 
-![Create](create.png)
+![Create](create.jpeg)
 
 ---
 
@@ -23,7 +23,7 @@ Inserção de Pikachu, Charizard e Bulbasaur no banco através do método
 Listagem de todos os Pokémons com `loadAll()` (`queryForAll`) e busca de um
 registro específico com `loadFromId()` (`queryForId`).
 
-![Retrieve](retrieve.png)
+![Retrieve](retrieve.jpeg)
 
 ---
 
@@ -32,7 +32,7 @@ registro específico com `loadFromId()` (`queryForId`).
 O nível do Pikachu é alterado de 12 para 20 através do método `update()`
 do Repository.
 
-![Update](update.png)
+![Update](update.jpeg)
 
 ---
 
@@ -41,7 +41,7 @@ do Repository.
 O Charizard é removido do banco através do método `delete()` do Repository,
 e a lista final é exibida sem ele.
 
-![Delete](delete.png)
+![Delete](delete.jpeg)
 
 ---
 
